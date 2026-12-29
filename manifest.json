@@ -1,0 +1,23 @@
+{
+  "name": "starkhud",
+  "author": "hari",
+  "version": "1.0.0",
+  "description": "Modular sci-fi standby & diagnostic HUD with auto-detected hardware telemetry, dynamic 3D chassis wireframe (gaming laptop, ultrabook, desktop tower), live cava audio visualizer, and 3-in-1 radar.",
+  "icon": "radar",
+  "settings": "Settings.qml",
+  "settingsUi": "SettingsUi.qml",
+  "entryPoints": [
+    {
+      "type": "custom",
+      "source": "StarkHud.qml"
+    }
+  ],
+  "binds": [
+    {
+      "key": "Mod+Shift+L",
+      "ipc": "starkhud toggle",
+      "description": "Toggle Stark HUD standby overlay"
+    }
+  ],
+  "tags": ["hud", "standby", "diagnostics", "telemetry", "audio", "visualizer", "radar", "3d"]
+}
